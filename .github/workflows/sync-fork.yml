@@ -1,12 +1,15 @@
 name: Sync Fork
+
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: '23 14 * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
-  sync:
+  sync-fork:
     runs-on: ubuntu-latest
     steps:
       - name: 同步默认分支
